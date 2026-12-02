@@ -72,15 +72,13 @@ kyan := Developer{
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐹 Task Manager API</h3>
-      <p>Multi-tenant task &amp; project REST API on Go's standard library: JWT auth, owner/admin/member RBAC, filters &amp; pagination, background reminder worker. No framework, no ORM.</p>
+      <h3>📦 gostock</h3>
+      <p>Stock &amp; order system for a family clothing store: REST API in Go (net/http, no framework) + SQLite, automatic stock deduction inside DB transactions, WhatsApp ordering bot.</p>
       <p>
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-        <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI"/>
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
       </p>
-      <a href="https://github.com/kianlabs/task-api"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
+      <a href="https://github.com/kianlabs/gostock"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>📄 DocuAsk</h3>
