@@ -175,7 +175,7 @@ kyan := Developer{
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kianlabs/kianlabs/main/assets/art/now-dark.svg"/><img src="https://raw.githubusercontent.com/kianlabs/kianlabs/main/assets/art/now-light.svg" height="44" alt=""/></picture> Currently
 
-- 🚀 Shipping client projects (Rahardjo Finance, Suro POS) while building backend fundamentals toward job-ready
+- 🚀 Shipping client work (Rahardjo Finance) and personal projects (Suro POS, gostock) while building backend fundamentals toward job-ready
 - 🐹 Learning and going deep on backend development with Go
 - 💼 Open to Junior Backend / Fullstack Developer roles — on-site Jawa, full-remote elsewhere
 
