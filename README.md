@@ -72,7 +72,7 @@ kyan := Developer{
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📦 GoStock V2</h3>
+      <h3>📦 GoStock</h3>
       <p>Mobile-first inventory &amp; order management PWA used in a family clothing business. Transaction-safe stock reservations (Keep), payments and refunds, partner-store settlements, daily sales reports, and manual WhatsApp batch photo sharing. Self-hosted on Android with verified SQLite backups and automated CI/E2E tests.</p>
       <p>
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
@@ -179,7 +179,7 @@ kyan := Developer{
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kianlabs/kianlabs/main/assets/art/now-dark.svg"/><img src="https://raw.githubusercontent.com/kianlabs/kianlabs/main/assets/art/now-light.svg" height="44" alt=""/></picture> Currently
 
-- 🚀 Shipping client work (Rahardjo Finance) and personal projects (Suro POS, GoStock V2) while building backend fundamentals toward job-ready
+- 🚀 Shipping client work (Rahardjo Finance) and personal projects (Suro POS, GoStock) while building backend fundamentals toward job-ready
 - 🐹 Learning and going deep on backend development with Go
 - 💼 Open to Junior Backend / Fullstack Developer roles — on-site Jawa, full-remote elsewhere
 
